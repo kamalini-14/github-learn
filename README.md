@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/kamalini-14/github-learn/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/kamalini-14/github-learn/tree/master/0904-fruit-into-baskets) |
 | [0981-time-based-key-value-store](https://github.com/kamalini-14/github-learn/tree/master/0981-time-based-key-value-store) |
+| [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/kamalini-14/github-learn/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/kamalini-14/github-learn/tree/master/1004-max-consecutive-ones-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kamalini-14/github-learn/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/kamalini-14/github-learn/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
 | [1652-defuse-the-bomb](https://github.com/kamalini-14/github-learn/tree/master/1652-defuse-the-bomb) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kamalini-14/github-learn/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/kamalini-14/github-learn/tree/master/3934-smallest-unique-subarray) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0981-time-based-key-value-store](https://github.com/kamalini-14/github-learn/tree/master/0981-time-based-key-value-store) |
+| [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
 ## Enumeration
 |  |
 | ------- |
