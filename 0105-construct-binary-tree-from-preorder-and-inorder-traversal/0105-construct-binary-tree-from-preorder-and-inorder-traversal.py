@@ -6,9 +6,6 @@
 #         self.right = right
 class Solution:
     def buildTree(self, preorder: list[int], inorder: list[int]) -> TreeNode | None:
-        d={}
-        for i in range(len(inorder)):
-            d[inorder[i]]=i
         p=0
         def bst(l,r):
             nonlocal p
