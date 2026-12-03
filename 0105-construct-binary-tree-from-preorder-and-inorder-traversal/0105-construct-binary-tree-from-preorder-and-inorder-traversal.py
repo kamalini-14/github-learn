@@ -16,7 +16,7 @@ class Solution:
                 return
             v=preorder[p]
             p+=1
-            m=d[v]
+            m=inorder.index(v)
             root=TreeNode(v)
             root.left=bst(l,m-1)
             root.right=bst(m+1,r)
