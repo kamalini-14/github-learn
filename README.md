@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/kamalini-14/github-learn/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
 | [1652-defuse-the-bomb](https://github.com/kamalini-14/github-learn/tree/master/1652-defuse-the-bomb) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kamalini-14/github-learn/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/kamalini-14/github-learn/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kamalini-14/github-learn/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/kamalini-14/github-learn/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
 ## Bitmask
 |  |
 | ------- |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -349,4 +352,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kamalini-14/github-learn/tree/master/0146-lru-cache) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
