@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kamalini-14/github-learn/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/kamalini-14/github-learn/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/kamalini-14/github-learn/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/kamalini-14/github-learn/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/kamalini-14/github-learn/tree/master/0187-repeated-dna-sequences) |
 | [0447-number-of-boomerangs](https://github.com/kamalini-14/github-learn/tree/master/0447-number-of-boomerangs) |
 | [0496-next-greater-element-i](https://github.com/kamalini-14/github-learn/tree/master/0496-next-greater-element-i) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/kamalini-14/github-learn/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kamalini-14/github-learn/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/kamalini-14/github-learn/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/kamalini-14/github-learn/tree/master/0146-lru-cache) |
 | [0203-remove-linked-list-elements](https://github.com/kamalini-14/github-learn/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/kamalini-14/github-learn/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/kamalini-14/github-learn/tree/master/0876-middle-of-the-linked-list) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/kamalini-14/github-learn/tree/master/0146-lru-cache) |
 | [0981-time-based-key-value-store](https://github.com/kamalini-14/github-learn/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
 ## Enumeration
@@ -336,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kamalini-14/github-learn/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kamalini-14/github-learn/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
