@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kamalini-14/github-learn/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/kamalini-14/github-learn/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kamalini-14/github-learn/tree/master/0119-pascals-triangle-ii) |
+| [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0447-number-of-boomerangs](https://github.com/kamalini-14/github-learn/tree/master/0447-number-of-boomerangs) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/kamalini-14/github-learn/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0485-max-consecutive-ones](https://github.com/kamalini-14/github-learn/tree/master/0485-max-consecutive-ones) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/kamalini-14/github-learn/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/kamalini-14/github-learn/tree/master/0059-spiral-matrix-ii) |
+| [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0931-minimum-falling-path-sum](https://github.com/kamalini-14/github-learn/tree/master/0931-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/kamalini-14/github-learn/tree/master/0980-unique-paths-iii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kamalini-14/github-learn/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/kamalini-14/github-learn/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0127-word-ladder](https://github.com/kamalini-14/github-learn/tree/master/0127-word-ladder) |
+| [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/kamalini-14/github-learn/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/kamalini-14/github-learn/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/kamalini-14/github-learn/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -352,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 ## Topological Sort
 |  |
