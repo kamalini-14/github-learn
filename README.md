@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/kamalini-14/github-learn/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/kamalini-14/github-learn/tree/master/1357-apply-discount-every-n-orders) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/kamalini-14/github-learn/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/kamalini-14/github-learn/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1844-replace-all-digits-with-characters](https://github.com/kamalini-14/github-learn/tree/master/1844-replace-all-digits-with-characters) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/kamalini-14/github-learn/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kamalini-14/github-learn/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/kamalini-14/github-learn/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kamalini-14/github-learn/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kamalini-14/github-learn/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/kamalini-14/github-learn/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kamalini-14/github-learn/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
 |  |
@@ -386,4 +390,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
