@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0127-word-ladder](https://github.com/kamalini-14/github-learn/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
+| [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/kamalini-14/github-learn/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/kamalini-14/github-learn/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/kamalini-14/github-learn/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
 ## Depth-First Search
 |  |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/kamalini-14/github-learn/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
+| [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/kamalini-14/github-learn/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/kamalini-14/github-learn/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamalini-14/github-learn/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
 ## Bidirectional Search
 |  |
