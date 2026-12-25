@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kamalini-14/github-learn/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/kamalini-14/github-learn/tree/master/0326-power-of-three) |
 | [0447-number-of-boomerangs](https://github.com/kamalini-14/github-learn/tree/master/0447-number-of-boomerangs) |
+| [0672-bulb-switcher-ii](https://github.com/kamalini-14/github-learn/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/kamalini-14/github-learn/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kamalini-14/github-learn/tree/master/1232-check-if-it-is-a-straight-line) |
 | [3360-stone-removal-game](https://github.com/kamalini-14/github-learn/tree/master/3360-stone-removal-game) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/kamalini-14/github-learn/tree/master/0187-repeated-dna-sequences) |
+| [0672-bulb-switcher-ii](https://github.com/kamalini-14/github-learn/tree/master/0672-bulb-switcher-ii) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/kamalini-14/github-learn/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0980-unique-paths-iii](https://github.com/kamalini-14/github-learn/tree/master/0980-unique-paths-iii) |
 ## Matrix
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/kamalini-14/github-learn/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kamalini-14/github-learn/tree/master/0672-bulb-switcher-ii) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/kamalini-14/github-learn/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/kamalini-14/github-learn/tree/master/0130-surrounded-regions) |
 | [0226-invert-binary-tree](https://github.com/kamalini-14/github-learn/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/kamalini-14/github-learn/tree/master/0437-path-sum-iii) |
+| [0672-bulb-switcher-ii](https://github.com/kamalini-14/github-learn/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kamalini-14/github-learn/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kamalini-14/github-learn/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kamalini-14/github-learn/tree/master/2097-valid-arrangement-of-pairs) |
