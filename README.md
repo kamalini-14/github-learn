@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/kamalini-14/github-learn/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kamalini-14/github-learn/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kamalini-14/github-learn/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/kamalini-14/github-learn/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1232-check-if-it-is-a-straight-line](https://github.com/kamalini-14/github-learn/tree/master/1232-check-if-it-is-a-straight-line) |
 | [3360-stone-removal-game](https://github.com/kamalini-14/github-learn/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kamalini-14/github-learn/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/kamalini-14/github-learn/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/kamalini-14/github-learn/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/kamalini-14/github-learn/tree/master/0735-asteroid-collision) |
 | [3360-stone-removal-game](https://github.com/kamalini-14/github-learn/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/kamalini-14/github-learn/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
